@@ -9,6 +9,10 @@ import 'package:trdltool/signals/version_signal.dart';
 import 'package:trdltool/theme/flex_theme.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
+// TODO: MCN belt na ontvangen DEI terug naar TRDL, maar beltoon speelt niet af.
+// TODO: Opleider wil ook geschiedenis DEI zoals TRDL zien.
+// TODO: Opleider wil de DEI eerst zien voor hij belt (knopje met oogje?).
+
 Future<void> main() async {
   // Bind the Flutter framework to the engine.
   WidgetsFlutterBinding.ensureInitialized();
